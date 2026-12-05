@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Hub | India's Student Community</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #b89642;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.hero h1 {
+    color: #d4af37;
+    font-size: clamp(36px, 6vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ccc;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #d4af37;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f1cf65;
+}
+
+.section-title {
+    color: #d4af37;
+    text-align: center;
+    font-size: 32px;
+    margin: 40px 0;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px 6% 70px;
+}
+
+.card {
+    background: #171717;
+    border: 1px solid #b89642;
+    border-radius: 12px;
+    padding: 35px 20px;
+    width: 270px;
+    text-align: center;
+}
+
+.card h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    border-top: 1px solid #333;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">STUDENT HUB</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#services">Explore</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Student Hub</h1>
+
+    <p>Your Campus. Your Community. Your Future.</p>
+
+    <button type="button" onclick="window.location.href='#services'">
+        Explore Now
+    </button>
+</section>
+
+<h2 class="section-title" id="services">
+    Explore Our Platform
+</h2>
+
+<section class="cards">
+
+    <div class="card" onclick="window.location.href='study-materials.html'" style="cursor:pointer;">
+        <h2>Study Materials</h2>
+        <p>Notes, PDFs and Previous Question Papers.</p>
+    </div>
+
+    <div class="card">
+        <h2>Campus Updates</h2>
+        <p>Latest College News and Announcements.</p>
+    </div>
+
+    <div class="card">
+        <h2>Student Community</h2>
+        <p>Connect and Learn Together.</p>
+    </div>
+
+</section>
+
+<footer id="contact">
+    © 2026 Student Hub | Made for Students
+</footer>
+
+</body>
+</html>
